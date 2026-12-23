@@ -1,0 +1,248 @@
+{
+  "name": "SquirtleDev",
+  "subtitle": "iOS ports and apps by SquirtleDev",
+  "description": "Unsigned IPA releases from SquirtleDev. AltStore or SideStore re-signs each app with your own Apple ID at install time. Game ports are import-only: bring your own legally obtained game files, nothing copyrighted is bundled.",
+  "iconURL": "https://squirtledev.github.io/ipa-source/source-icon.png",
+  "headerURL": "https://squirtledev.github.io/ipa-source/header.jpg",
+  "website": "https://github.com/SquirtleDev",
+  "tintColor": "#3FA9C9",
+  "featuredApps": [
+    "com.squirtle.sonicshattered",
+    "com.archivex.ios",
+    "com.killerinstinct.snes",
+    "com.sonic1.genesis"
+  ],
+  "apps": [
+    {
+      "name": "Sonic: Shattered Reality",
+      "bundleIdentifier": "com.squirtle.sonicshattered",
+      "developerName": "SquirtleDev",
+      "subtitle": "Genesis-style action roguelike",
+      "localizedDescription": "A full Sonic-themed Binding of Isaac-style roguelike: 3 chapters, procedural floors, bosses, shops, secret rooms, 18 stacking items, twin-stick combat, spin dash, bombs, chiptune audio and 16-bit pixel art with animation everywhere.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/sonic-shattered.png",
+      "tintColor": "#2456E6",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "marketingVersion": "1.0 (1)",
+          "date": "2026-12-23T08:40:43Z",
+          "localizedDescription": "Unsigned IPA. Sign with your own method before installing.",
+          "downloadURL": "https://github.com/SquirtleDev/The-Binding-Of-Sonic---Shattered-Reality/releases/download/build-19/SonicShattered-unsigned.ipa",
+          "size": 118146,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "screenshots": [
+        {
+          "imageURL": "https://squirtledev.github.io/ipa-source/screenshots/sonic-shattered/store-1.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://squirtledev.github.io/ipa-source/screenshots/sonic-shattered/store-2.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://squirtledev.github.io/ipa-source/screenshots/sonic-shattered/store-3.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://squirtledev.github.io/ipa-source/screenshots/sonic-shattered/store-4.png",
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "name": "ArchiveX",
+      "bundleIdentifier": "com.archivex.ios",
+      "developerName": "SquirtleDev",
+      "subtitle": "Archive manager + download manager",
+      "localizedDescription": "Extract and compress 76 archive formats on-device, with a library, password ZIP support and a multi-connection download manager that saves into Documents/Inbox. Bounded memory, no analytics.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/archivex.png",
+      "tintColor": "#F59E0B",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "marketingVersion": "1.0 (1)",
+          "date": "2026-12-23T08:51:04Z",
+          "localizedDescription": "Unsigned ArchiveX IPA. Sign/install with your own method.\nFully offline archive manager: ZIP-family, TAR variants, gz/xz/zst/lz4/br streams, password ZIP, 7z/RAR extraction, ZAR, Xbox XISO tools.",
+          "downloadURL": "https://github.com/SquirtleDev/ArchiveX/releases/download/build-40/ArchiveX-unsigned.ipa",
+          "size": 4010676,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Killer Instinct SNES",
+      "bundleIdentifier": "com.killerinstinct.snes",
+      "developerName": "SquirtleDev",
+      "subtitle": "Native iOS port, import your ROM",
+      "localizedDescription": "Killer Instinct recompiled for iOS with sidebar touch controls, layout editor, cheats and settings. Import your own USA v1.1 ROM (.smc/.sfc); no ROM is bundled.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/killer-instinct-snes.png",
+      "tintColor": "#7C3AED",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "marketingVersion": "0.1.0 (1)",
+          "date": "2026-12-20T02:13:26Z",
+          "localizedDescription": "Unsigned `KillerInstinctSNES.ipa` (bundle ID `com.killerinstinct.snes`).\nSign/install with your own method, launch, and import your own\nKiller Instinct USA v1.1 ROM (.sfc/.smc) on first launch.\nNo ROM is included.",
+          "downloadURL": "https://github.com/SquirtleDev/KillerInstinctSNES/releases/download/build-13/KillerInstinctSNES.ipa",
+          "size": 2302117,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Sonic 1 Genesis",
+      "bundleIdentifier": "com.sonic1.genesis",
+      "developerName": "SquirtleDev",
+      "subtitle": "Native iOS port, import your ROM",
+      "localizedDescription": "Sonic the Hedgehog (Genesis REV00) recompiled for iOS with 3D touch controls, CRT options, cheats and a layout editor. Import your own ROM; no ROM is bundled.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/sonic-1-genesis.png",
+      "tintColor": "#2563EB",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "6",
+          "marketingVersion": "1.0 (6)",
+          "date": "2026-12-21T18:29:02Z",
+          "localizedDescription": "Unsigned `Sonic1Genesis.ipa` (bundle ID `com.sonic1.genesis`, app version 1.0 = REV00).\nSign/install with your own method, launch, and import your own\nSonic the Hedgehog REV00 (USA/Europe) ROM (.md/.bin/.gen) on first launch.\nPlayable build: segagenesisrecomp engine + touch overlay, interpreter-only.\nNo ROM is included. If it crashes, send GENESIS.log from\nFiles > On My iPhone > Sonic 1.",
+          "downloadURL": "https://github.com/SquirtleDev/Sonic1Genesis/releases/download/build-6/Sonic1Genesis.ipa",
+          "size": 2454930,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Secret of Mana SNES",
+      "bundleIdentifier": "com.secretofmana.snes",
+      "developerName": "SquirtleDev",
+      "subtitle": "Native iOS port, import your ROM",
+      "localizedDescription": "Secret of Mana recompiled for iOS with touch controls, cheats and settings. Import your own ROM; no ROM is bundled.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/secret-of-mana-snes.png",
+      "tintColor": "#16A34A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "marketingVersion": "0.1.0 (1)",
+          "date": "2026-12-20T13:24:32Z",
+          "localizedDescription": "Unsigned `SecretOfManaSNES.ipa` (bundle ID `com.secretofmana.snes`).\nSign/install with your own method, launch, and import your own\nSecret of Mana USA ROM (.sfc/.smc) on first launch.\nNo ROM is included.",
+          "downloadURL": "https://github.com/SquirtleDev/SecretOfManaSNES/releases/download/build-4/SecretOfManaSNES.ipa",
+          "size": 1535020,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Contra III SNES",
+      "bundleIdentifier": "com.contra3.snes",
+      "developerName": "SquirtleDev",
+      "subtitle": "Native iOS port, import your ROM",
+      "localizedDescription": "Contra III: The Alien Wars recompiled for iOS with touch controls and settings. Import your own ROM; no ROM is bundled.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/contra-3-snes.png",
+      "tintColor": "#DC2626",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "marketingVersion": "0.1.0 (1)",
+          "date": "2026-12-20T04:17:59Z",
+          "localizedDescription": "Unsigned `Contra3SNES.ipa` (bundle ID `com.contra3.snes`).\nSign/install with your own method, launch, and import your own\nContra III USA ROM (.sfc/.smc) on first launch.\nNo ROM is included.",
+          "downloadURL": "https://github.com/SquirtleDev/Contra3SNES/releases/download/build-2/Contra3SNES.ipa",
+          "size": 3065953,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Super Mario World SNES",
+      "bundleIdentifier": "com.supermarioworld.snes",
+      "developerName": "SquirtleDev",
+      "subtitle": "Native iOS port, import your ROM",
+      "localizedDescription": "Super Mario World recompiled for iOS with touch controls and settings. Import your own ROM; no ROM is bundled.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/super-mario-world-snes.png",
+      "tintColor": "#EAB308",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "marketingVersion": "1.0 (1)",
+          "date": "2026-12-20T05:15:57Z",
+          "localizedDescription": "Unsigned `SuperMarioWorldSNES.ipa` (bundle ID `com.supermarioworld.snes`).\nSign/install with your own method, launch, and import your own\nSuper Mario World USA ROM (.sfc/.smc) on first launch.\nNo ROM is included.",
+          "downloadURL": "https://github.com/SquirtleDev/SuperMarioWorldSNES/releases/download/build-1/SuperMarioWorldSNES.ipa",
+          "size": 2792879,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Donkey Kong Country SNES",
+      "bundleIdentifier": "com.donkeykongcountry.snes",
+      "developerName": "SquirtleDev",
+      "subtitle": "Native iOS port, import your ROM",
+      "localizedDescription": "Donkey Kong Country recompiled for iOS with touch controls and settings. Import your own ROM; no ROM is bundled.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/donkey-kong-country-snes.png",
+      "tintColor": "#92400E",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "1",
+          "marketingVersion": "1.2 (1)",
+          "date": "2026-12-20T05:40:11Z",
+          "localizedDescription": "Unsigned `DonkeyKongCountrySNES.ipa` (bundle ID `com.donkeykongcountry.snes`).\nSign/install with your own method, launch, and import your own\nDonkey Kong Country USA ROM (.sfc/.smc) on first launch.\nNo ROM is included.",
+          "downloadURL": "https://github.com/SquirtleDev/DonkeyKongCountrySNES/releases/download/build-1/DonkeyKongCountrySNES.ipa",
+          "size": 2747477,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
