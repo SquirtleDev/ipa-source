@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SquirtleDev — AltStore / SideStore source</title>
+<meta name="description" content="Add the SquirtleDev source to AltStore or SideStore: iOS ports and apps, auto-updated from GitHub releases.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, system-ui, sans-serif; background: #0c0e15; color: #f2f4f8; }
+  main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; text-align: center; }
+  img.icon { width: 112px; height: 112px; border-radius: 25px; }
+  h1 { font-size: 34px; margin: 18px 0 6px; }
+  p.sub { color: #aab3c5; margin: 0 0 28px; }
+  .btn { display: block; margin: 12px 0; padding: 16px; border-radius: 16px; font-size: 18px; font-weight: 600;
+         text-decoration: none; color: #fff; background: #2563eb; }
+  .btn.alt { background: #0e7490; }
+  .url { margin-top: 28px; padding: 14px; border-radius: 12px; background: #161a26; color: #cbd5e1;
+         font-family: ui-monospace, monospace; font-size: 13px; word-break: break-all; user-select: all; }
+  .note { color: #8b94a7; font-size: 14px; line-height: 1.55; margin-top: 24px; text-align: left; }
+  a { color: #7dd3fc; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="source-icon.png" alt="SquirtleDev">
+  <h1>SquirtleDev</h1>
+  <p class="sub">iOS ports &amp; apps — auto-updated from GitHub releases</p>
+
+  <a class="btn" href="sidestore://source?url=https://squirtledev.github.io/ipa-source/source.json">Add to SideStore</a>
+  <a class="btn alt" href="altstore://source?url=https://squirtledev.github.io/ipa-source/source.json">Add to AltStore</a>
+
+  <div class="url">https://squirtledev.github.io/ipa-source/source.json</div>
+
+  <p class="note">
+    Or add it manually: <b>SideStore</b> → Sources → <b>+</b> → paste the URL above.
+    <b>AltStore</b> → Browse → <b>+</b> → paste the URL above.
+  </p>
+  <p class="note">
+    All IPAs are unsigned and get re-signed with your own Apple ID at install time.
+    Game ports are import-only: bring your own legally obtained ROM/disc files.
+    Source code and app list: <a href="https://github.com/SquirtleDev/ipa-source">github.com/SquirtleDev/ipa-source</a>
+  </p>
+</main>
+</body>
+</html>
