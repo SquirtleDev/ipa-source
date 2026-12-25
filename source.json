@@ -14,6 +14,64 @@
   ],
   "apps": [
     {
+      "name": "Squirtle Save Garage",
+      "bundleIdentifier": "com.squirtle.savegarage",
+      "developerName": "SquirtleDev",
+      "subtitle": "GTA VI save editor for iOS",
+      "localizedDescription": "GTA VI save editor for iOS: AUTO one-tap setup with PS5 step popups, setup wizard, money, cars/garages/mod shop/paint/plates, weapons and parts, wardrobe/outfits, play as anyone, body sliders, interactive map with tap-a-store add, 100% pack, clone/backup/compare slots. Story mode only.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/squirtle-save-garage.png",
+      "tintColor": "#EC4899",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "buildVersion": "21",
+          "marketingVersion": "0.8.1 (21)",
+          "date": "2026-12-25T19:54:30Z",
+          "localizedDescription": "Unsigned Squirtle Save Garage v0.8.1 (build 21) IPA. Sign/install with your own method (AltStore/SideStore). GTA VI save editor for iOS: AUTO one-tap, setup wizard, money, cars, weapons, wardrobe, play as anyone, interactive map, 100% pack. SHA-256: 073b5d9b7519955946b3e2fb7d5ccd66a497433d4ec9c95b0ef6dd33e23ff707",
+          "downloadURL": "https://github.com/SquirtleDev/SquirtleSaveGarage/releases/download/v0.8.1/SquirtleSaveGaragev0.8.1.ipa",
+          "size": 50379439,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Find and connect to your PS5 on your home network for Data Transfer save download/upload."
+        }
+      }
+    },
+    {
+      "name": "Squirtle Downloader",
+      "bundleIdentifier": "com.squirtle.downloader",
+      "developerName": "SquirtleDev",
+      "subtitle": "Background downloader + ad blocker",
+      "localizedDescription": "Background segmented downloads that keep going when you leave the app, strict ad/redirect blocker with captcha support, Google Drive upload, library with thumbnails, stats cards, bookmarks/history, appearance styles, torrent/magnet, share extension and widgets.",
+      "iconURL": "https://squirtledev.github.io/ipa-source/icons/squirtle-downloader.png",
+      "tintColor": "#3FA9C9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.8",
+          "buildVersion": "12",
+          "marketingVersion": "1.3.8 (12)",
+          "date": "2026-12-25T19:51:57Z",
+          "localizedDescription": "Unsigned Squirtle Downloader v1.3.8 (build 12) IPA. Sign/install with your own method (AltStore/SideStore).\nBackground segmented downloads, strict ad/redirect blocker, Drive upload, library tab, stats, bookmarks/history, appearance styles, torrent, share extension/widgets.\nSHA-256: 09032d8e22ad13d3b928b33e8cfa4a58e38b19279da34f001ac94e9386b4abc7",
+          "downloadURL": "https://github.com/SquirtleDev/SquirtleDownloader/releases/download/v1.3.8/SquirtleDownloaderV1.3.8.ipa",
+          "size": 3546509,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlock Squirtle Downloader and view hidden downloads.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Optional background keep-alive keeps downloads live in the background. Your location is discarded \u2014 never stored, logged, or sent anywhere.",
+          "NSLocationWhenInUseUsageDescription": "Optional background keep-alive keeps downloads live in the background. Your location is discarded \u2014 never stored, logged, or sent anywhere."
+        }
+      }
+    },
+    {
       "name": "Sonic: Shattered Reality",
       "bundleIdentifier": "com.squirtle.sonicshattered",
       "developerName": "SquirtleDev",
