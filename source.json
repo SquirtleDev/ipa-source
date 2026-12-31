@@ -131,12 +131,12 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "42",
-          "marketingVersion": "1.0 (42)",
-          "date": "2026-12-25T14:27:40Z",
+          "buildVersion": "43",
+          "marketingVersion": "1.0 (43)",
+          "date": "2026-12-31T17:35:54Z",
           "localizedDescription": "Unsigned ArchiveX IPA. Sign/install with your own method.\nFully offline archive manager: ZIP-family, TAR variants, gz/xz/zst/lz4/br streams, password ZIP, 7z/RAR extraction, ZAR, Xbox XISO tools.",
-          "downloadURL": "https://github.com/SquirtleDev/ArchiveX/releases/download/build-42/ArchiveX-unsigned.ipa",
-          "size": 4446374,
+          "downloadURL": "https://github.com/SquirtleDev/ArchiveX/releases/download/build-43/ArchiveX-unsigned.ipa",
+          "size": 4911618,
           "minOSVersion": "17.0"
         }
       ],
